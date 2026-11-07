@@ -1,113 +1,117 @@
-brew "act"
-brew "autojump"
-brew "automake"
-brew "gcc"
-brew "btop"
-brew "ccache"
-brew "cmake"
-brew "ctop"
+# Load/unload environment variables based on $PWD
 brew "direnv"
-brew "dive"
-brew "duf"
+# Simple, fast and user-friendly alternative to find
 brew "fd"
+# Command-line fuzzy finder written in Go
 brew "fzf"
+# GitHub command-line tool
 brew "gh"
+# Distributed revision control system
 brew "git"
+# Syntax-highlighting pager for git and diff output
 brew "git-delta"
+# Native sequence editor for Git interactive rebase
 brew "git-interactive-rebase-tool"
+# Assorted git-related scripts and tools
 brew "git-tools"
-brew "glances"
+# GNU implementation of the famous stream editor
 brew "gnu-sed"
+# GNU implementation of time utility
 brew "gnu-time"
+# Open source programming language to build simple/reliable/efficient software
 brew "go"
-brew "graphviz"
-brew "hadolint"
-brew "uv"
-brew "hatch"
-brew "helm"
-brew "htop"
+# Lightweight and flexible command-line JSON processor
 brew "jq"
-brew "k9s"
-brew "kind"
-brew "kustomize"
-brew "libomp"
-brew "llvm"
+# Clone of ls with colorful output, file type icons, and more
 brew "lsd"
+# Mac App Store command-line interface
 brew "mas"
+# Fly through your shell history
 brew "mcfly"
+# Fast Cross-Platform Package Manager
 brew "micromamba"
+# Ambitious Vim-fork focused on extensibility and agility
 brew "neovim"
-brew "openblas"
+# Package management made easy
 brew "pixi"
-brew "pkgconf"
+# Framework for managing multi-language pre-commit hooks
 brew "pre-commit"
-brew "protobuf"
+# Search tool like grep and The Silver Searcher
 brew "ripgrep"
-brew "scmpuff"
+# Cross-shell prompt for astronauts
 brew "starship"
-brew "tlrc"
+# Terminal multiplexer
 brew "tmux"
-brew "tmuxinator"
+# Display directories as trees (with optional color/HTML output)
 brew "tree"
+# Sends magic packets to wake up network-devices
 brew "wakeonlan"
+# Internet file retriever
 brew "wget"
-brew "zellij"
+# Shell extension to navigate your filesystem faster
 brew "zoxide"
+# Password manager that keeps all passwords secure behind one password
 cask "1password"
-cask "1password-cli"
+# Free video downloader
 cask "4k-video-downloader+"
-cask "aerospace"
+# Application launcher and productivity software
 cask "alfred"
-cask "alt-tab"
+# Application uninstaller
 cask "appcleaner"
-cask "balenaetcher"
-cask "betterdisplay"
+# Tool to customise input devices and automate computer systems
 cask "bettertouchtool"
+# Web browser focusing on privacy
 cask "brave-browser"
+# Use your phone as a high-quality webcam with image tuning controls
+cask "camo-studio"
+# API documentation browser and code snippet manager
 cask "dash"
+# Voice and text chat software
 cask "discord"
-cask "docker"
-cask "drawio"
-cask "espanso"
 cask "font-fira-code"
 cask "font-fira-code-nerd-font"
 cask "font-jetbrains-mono"
 cask "font-jetbrains-mono-nerd-font"
-cask "google-chrome"
+# Terminal emulator that uses platform-native UI and GPU acceleration
+cask "ghostty"
+# Tools to protect your emails and files
 cask "gpg-suite"
-cask "homerow"
+# Tool to optimise images to a smaller size
 cask "imageoptim"
-cask "iterm2"
-cask "kaleidoscope"
+# Keyboard customiser
 cask "karabiner-elements"
+# File archiver
 cask "keka"
+# Utility to move and zoom windows—on one display
 cask "moom"
+# Audio interface driver for Motu M-Series (M2, M4, M6) audio interfaces
 cask "motu-m-series"
+# Free and open-source RSS reader
 cask "netnewswire"
+# Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
-cask "quarto"
-cask "screenflow"
+# Screenshot measurement and annotation tool
 cask "shottr"
-cask "slack"
+# Video game digital distribution service
 cask "steam"
+# File transfer application
 cask "transmit"
-cask "visual-studio-code"
-cask "zoom"
-cask "zotero"
+# Multiplayer code editor
+cask "zed"
 mas "1Password for Safari", id: 1569813296
-mas "AdGuard for Safari", id: 1440147259
 mas "DaisyDisk", id: 411643860
-mas "Deliveries", id: 290986013
-mas "Diarium", id: 1502834782
 mas "Elmedia Player", id: 937759555
 mas "Flow", id: 1423210932
+mas "GarageBand", id: 682658836
 mas "Gifski", id: 1351639930
 mas "GoodLinks", id: 1474335294
 mas "GoodTask", id: 1143437985
 mas "Hush", id: 1544743900
+mas "iMovie", id: 408981434
+mas "Keynote", id: 361285480
 mas "LanScan", id: 472226235
-mas "Marked 2", id: 890031187
-mas "Obsidian Web Clipper", id: 6720708363
+mas "Numbers", id: 361304891
+mas "Pages", id: 361309726
 mas "PCalc", id: 403504866
 mas "Pixelmator Pro", id: 1289583905
 mas "Presentify", id: 1507246666
@@ -116,4 +120,4 @@ mas "SiteSucker", id: 442168834
 mas "TextSniper", id: 1528890965
 mas "Velja", id: 1607635845
 mas "Windows App", id: 1295203466
-mas "WireGuard", id: 1451685025
+mas "Wipr", id: 1662217862

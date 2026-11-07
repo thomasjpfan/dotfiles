@@ -33,17 +33,11 @@ ln -sf ~/dotfiles/ripgreprc ~/.config/ripgreprc
 ln -sf ~/dotfiles/bin ~/bin
 ln -sf ~/dotfiles/direnvrc ~/.direnvrc
 mkdir -p ~/.config/karabiner
-mkdir -p ~/.jupyter
 ln -sf ~/dotfiles/karabiner.json  ~/.config/karabiner/karabiner.json
-ln -sf ~/dotfiles/jupyter_config.json ~/.jupyter/jupyter_config.json
 ln -sf ~/dotfiles/starship.toml ~/.config/starship.toml
 
 mkdir -p ~/.config/nvim
 ln -sf ~/dotfiles/nvim-config.vim ~/.config/nvim/init.vim
-```
-
-```bash
-ln -sf ~/dotfiles/espanso "$(espanso path config)"
 ```
 
 ## Install vim plugins
