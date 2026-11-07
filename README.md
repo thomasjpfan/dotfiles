@@ -17,6 +17,8 @@ sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.
 brew bundle install
 ```
 
+Install tailscale: https://tailscale.com/docs/install/mac
+
 ## Link
 
 ```bash

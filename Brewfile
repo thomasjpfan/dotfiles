@@ -52,12 +52,12 @@ brew "wget"
 brew "zoxide"
 # Password manager that keeps all passwords secure behind one password
 cask "1password"
-# Free video downloader
-cask "4k-video-downloader+"
 # Application launcher and productivity software
 cask "alfred"
 # Application uninstaller
 cask "appcleaner"
+# Multi-cloud backup application
+cask "arq"
 # Tool to customise input devices and automate computer systems
 cask "bettertouchtool"
 # Web browser focusing on privacy
@@ -68,6 +68,8 @@ cask "camo-studio"
 cask "dash"
 # Voice and text chat software
 cask "discord"
+# Downloads videos from different websites
+cask "downie"
 cask "font-fira-code"
 cask "font-fira-code-nerd-font"
 cask "font-jetbrains-mono"
@@ -82,6 +84,8 @@ cask "imageoptim"
 cask "karabiner-elements"
 # File archiver
 cask "keka"
+# Adaptive brightness for external displays
+cask "lunar"
 # Utility to move and zoom windows—on one display
 cask "moom"
 # Audio interface driver for Motu M-Series (M2, M4, M6) audio interfaces
@@ -99,6 +103,7 @@ cask "transmit"
 # Multiplayer code editor
 cask "zed"
 mas "1Password for Safari", id: 1569813296
+mas "Amphetamine", id: 937984704
 mas "DaisyDisk", id: 411643860
 mas "Elmedia Player", id: 937759555
 mas "Flow", id: 1423210932
@@ -116,7 +121,6 @@ mas "PCalc", id: 403504866
 mas "Pixelmator Pro", id: 1289583905
 mas "Presentify", id: 1507246666
 mas "rcmd", id: 1596283165
-mas "SiteSucker", id: 442168834
 mas "TextSniper", id: 1528890965
 mas "Velja", id: 1607635845
 mas "Windows App", id: 1295203466
