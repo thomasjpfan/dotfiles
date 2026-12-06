@@ -22,6 +22,8 @@ brew "gnu-time"
 brew "go"
 # Lightweight and flexible command-line JSON processor
 brew "jq"
+# Simple terminal UI for git commands
+brew "lazygit"
 # Clone of ls with colorful output, file type icons, and more
 brew "lsd"
 # Mac App Store command-line interface
@@ -60,8 +62,6 @@ cask "appcleaner"
 cask "arq"
 # Tool to customise input devices and automate computer systems
 cask "bettertouchtool"
-# Web browser focusing on privacy
-cask "brave-browser"
 # Use your phone as a high-quality webcam with image tuning controls
 cask "camo-studio"
 # API documentation browser and code snippet manager
@@ -76,16 +76,22 @@ cask "font-jetbrains-mono"
 cask "font-jetbrains-mono-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
+# Web browser
+cask "google-chrome"
 # Tools to protect your emails and files
 cask "gpg-suite"
 # Tool to optimise images to a smaller size
 cask "imageoptim"
+# Terminal emulator as alternative to Apple's Terminal app
+cask "iterm2"
 # Keyboard customiser
 cask "karabiner-elements"
 # File archiver
 cask "keka"
 # Adaptive brightness for external displays
 cask "lunar"
+# Speech recognition tool
+cask "macwhisper"
 # Utility to move and zoom windows—on one display
 cask "moom"
 # Audio interface driver for Motu M-Series (M2, M4, M6) audio interfaces
@@ -100,10 +106,11 @@ cask "shottr"
 cask "steam"
 # File transfer application
 cask "transmit"
-# Multiplayer code editor
-cask "zed"
+# Open-source code editor
+cask "visual-studio-code"
 mas "1Password for Safari", id: 1569813296
 mas "Amphetamine", id: 937984704
+mas "Crouton", id: 1461650987
 mas "DaisyDisk", id: 411643860
 mas "Elmedia Player", id: 937759555
 mas "Flow", id: 1423210932
@@ -115,12 +122,12 @@ mas "Hush", id: 1544743900
 mas "iMovie", id: 408981434
 mas "Keynote", id: 361285480
 mas "LanScan", id: 472226235
+mas "Mela", id: 1568924476
 mas "Numbers", id: 361304891
 mas "Pages", id: 361309726
 mas "PCalc", id: 403504866
 mas "Pixelmator Pro", id: 1289583905
 mas "Presentify", id: 1507246666
-mas "rcmd", id: 1596283165
 mas "TextSniper", id: 1528890965
 mas "Velja", id: 1607635845
 mas "Windows App", id: 1295203466
