@@ -48,6 +48,42 @@ ln -sf ~/dotfiles/nvim-config.vim ~/.config/nvim/init.vim
 nvim +PlugInstall +qall
 ```
 
+## Optional mini.nvim profile
+
+With Neovim 0.12 or newer, link the profile and open a new shell.
+
+```bash
+mkdir -p ~/.config/mini-nvim
+ln -sf ~/dotfiles/mini-nvim.lua ~/.config/mini-nvim/init.lua
+```
+
+Run `mn [file]` to use this profile. The first launch installs mini.nvim automatically.
+
+Press Space and pause to see shortcuts. Press Space then `f` for the search menu.
+
+| Keys | Action |
+| --- | --- |
+| Space then `ff`, `fg`, `fb`, `fh` | Find files, grep live, switch buffers, search help |
+| Space then `fr`, `fv` | Browse recent files or visits in the current project |
+| Space then `fd`, `fc` | Browse diagnostics or preview colorschemes |
+| Space then `gc`, `gh` | Browse Git commits or unstaged changes |
+| Space then `bd` | Close the buffer and keep the window layout |
+| Space then `tw` | Trim trailing whitespace in the current buffer |
+| Space then `ss`, `sr` | Save a named session or restore one |
+| Space then `e` | Toggle the file explorer |
+| Space then `l` or `w` | Jump to a visible line or word |
+| `ysiw)`, `ds)`, `cs)]` | Wrap a word in parentheses, remove them, or change them to brackets |
+| `gS` | Split or join arguments |
+| Alt + `h`, `j`, `k`, `l` | Move the current line or selection |
+| `[h`, `]h` | Jump to the previous or next Git hunk |
+| `[b`, `]b` / `[q`, `]q` / `[d`, `]d` | Navigate buffers, quickfix entries or diagnostics |
+| `[i`, `]i` | Jump to the top or bottom of the indentation scope |
+| `ga`, `gA` | Align selected text without or with a preview |
+| `cx`, `cr`, `gm`, `gs` | Exchange, replace from a register, duplicate or sort text |
+
+Sessions are saved manually in the profile's data directory. Reusing a name
+overwrites that session. Save file edits separately before quitting.
+
 ## OSX setup
 
 ```bash

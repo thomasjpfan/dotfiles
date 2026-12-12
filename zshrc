@@ -168,6 +168,7 @@ alias ipy-install="python -m ipykernel install --user --name"
 alias wakeub="ssh mini -t 'bash -i -c "wakeub"'"
 alias lg="lazygit"
 alias lv='NVIM_APPNAME=lazyvim nvim'
+alias mn='NVIM_APPNAME=mini-nvim nvim'
 
 
 [ -x "$(command -v /opt/homebrew/bin/brew)" ] && export PATH="$(brew --prefix gnu-sed)/libexec/gnubin:$PATH"
